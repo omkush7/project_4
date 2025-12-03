@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HelpHands Non-Profit Organization</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f6fff8;
+    }
+
+    header {
+        background: #007a33;
+        color: white;
+        text-align: center;
+        padding: 25px;
+    }
+
+    nav {
+        background: #b4e5c2;
+        text-align: center;
+        padding: 10px;
+    }
+
+    nav a {
+        color: #004d20;
+        font-weight: bold;
+        text-decoration: none;
+        margin: 0 15px;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    main {
+        max-width: 1100px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    section {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        border: 1px solid #97d9ac;
+        margin-bottom: 40px;
+    }
+
+    h2 {
+        color: #004d20;
+        margin-top: 0;
+    }
+
+    /* EVENTS */
+    .event {
+        border-bottom: 1px solid #b3e6c7;
+        padding: 10px 0;
+    }
+
+    .event:last-child {
+        border-bottom: none;
+    }
+
+    /* DONATION BOX */
+    .donate-box {
+        background: #e3f8eb;
+        border-left: 4px solid #007a33;
+        padding: 10px;
+        border-radius: 4px;
+        margin-bottom: 10px;
+    }
+
+    /* VOLUNTEER FORM */
+    form label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+
+    form input, form textarea, form select {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 4px;
+        border: 1px solid #97d9ac;
+        box-sizing: border-box;
+    }
+
+    form button {
+        margin-top: 15px;
+        padding: 10px 20px;
+        border: none;
+        background: #007a33;
+        color: white;
+        border-radius: 4px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    form button:hover {
+        background: #005726;
+    }
+
+    footer {
+        background: #007a33;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>HelpHands Non-Profit Organization</h1>
+    <p>Together We Can Make the World Better 🌍💚</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#mission">Mission</a>
+    <a href="#events">Events</a>
+    <a href="#donate">Donate</a>
+    <a href="#volunteer">Volunteer</a>
+</nav>
+
+<!-- MAIN CONTENT -->
+<main>
+
+<!-- MISSION SECTION -->
+<section id="mission">
+    <h2>🌱 Our Mission</h2>
+    <p>
+        <strong>HelpHands</strong> is a non-profit organization dedicated to supporting underprivileged communities 
+        by providing education, food, and healthcare support. We believe in creating equal opportunities 
+        for every human being, regardless of their background.
+    </p>
+</section>
+
+<!-- UPCOMING EVENTS -->
+<section id="events">
+    <h2>📅 Upcoming Events</h2>
+
+    <div class="event">
+        <strong>Free Health Check-Up Camp</strong>
+        <p>📍 Community Hall, Lucknow | 🗓 15 Dec 2025</p>
+    </div>
+
+    <div class="event">
+        <strong>Food Distribution Drive</strong>
+        <p>📍 Railway Station Area | 🗓 22 Dec 2025</p>
+    </div>
+
+    <div class="event">
+        <strong>Education Awareness Workshop</strong>
+        <p>📍 Government School, Bareilly | 🗓 7 Jan 2026</p>
+    </div>
+</section>
+
+<!-- DONATION OPTIONS -->
+<section id="donate">
+    <h2>💰 Support Us With Donation</h2>
+    <p>Your small help can make a huge difference. Choose how you want to contribute:</p>
+
+    <div class="donate-box">📌 Donate Clothes</div>
+    <div class="donate-box">📌 Donate Food Packages</div>
+    <div class="donate-box">📌 Donate Study Materials</div>
+    <div class="donate-box">📌 Monetary Donation (UPI/Bank Transfer)</div>
+
+    <p style="font-size: 12px; color: #444;">*This is a student project. Donations shown are demo only.</p>
+</section>
+
+<!-- VOLUNTEER FORM -->
+<section id="volunteer">
+    <h2>🤝 Become a Volunteer</h2>
+    <p>Fill this form to join us as a volunteer.</p>
+
+    <form>
+        <label>Your Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="name@example.com" required>
+
+        <label>Phone</label>
+        <input type="tel" placeholder="Enter phone number" required>
+
+        <label>Area of Interest</label>
+        <select required>
+            <option value="">-- Choose Area --</option>
+            <option>Teaching & Education</option>
+            <option>Food Distribution</option>
+            <option>Medical Support</option>
+            <option>Event Management</option>
+        </select>
+
+        <label>Message/Reason</label>
+        <textarea rows="3" placeholder="Why do you want to volunteer?"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p style="font-size: 12px; color: #444;">*For demonstration only. No real submission.</p>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    © 2025 HelpHands Non-Profit Organization | Student Project | Serve Humanity 💚
+</footer>
+
+</body>
+</html>
